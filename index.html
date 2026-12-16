@@ -193,7 +193,7 @@ outputs forwarded to the synthesis session.</p>
     <details>
     <summary>MASTER_PLAN — PASS
     <span>2/20 units</span></summary>
-    <small class="sid">SESSION-EVIDENCE-01</small>
+    <small class="sid">EVIDENCE-001</small>
     <pre>[
   {
     &quot;specialist&quot;: &quot;environment&quot;,
@@ -229,7 +229,7 @@ outputs forwarded to the synthesis session.</p>
     <details>
     <summary>ENVIRONMENT — PASS
     <span>11/15 units</span></summary>
-    <small class="sid">SESSION-EVIDENCE-02</small>
+    <small class="sid">EVIDENCE-002</small>
     <pre>**SIMULATION ONLY — Babylon, Iraq**
 
 - **Risk: High.** Synthetic rainfall of 85 mm/24h and a flagged flood threat indicate potential inundation; a 40% water shortage compounds supply stress and contamination risks.
@@ -241,7 +241,7 @@ outputs forwarded to the synthesis session.</p>
     <details>
     <summary>ELECTRICITY — PASS
     <span>2/15 units</span></summary>
-    <small class="sid">SESSION-EVIDENCE-03</small>
+    <small class="sid">EVIDENCE-003</small>
     <pre>Simulation only — Babylon, Iraq.
 
 - **Deficit:** 120 − 100 = **20 units**, or **16.7% of demand**.
@@ -254,7 +254,7 @@ outputs forwarded to the synthesis session.</p>
     <details>
     <summary>POWER_PLANT — PASS
     <span>10/15 units</span></summary>
-    <small class="sid">SESSION-EVIDENCE-04</small>
+    <small class="sid">EVIDENCE-004</small>
     <pre>Simulation only — Babylon, Iraq.
 
 - **Risk:** PARTIAL_FAILURE threatens generation continuity. Electricity deficit: 120 − 100 = **20 units**, or **16.7% of demand**. Flooding could compound disruption; water station failure is flagged within 60 minutes.
@@ -266,7 +266,7 @@ outputs forwarded to the synthesis session.</p>
     <details>
     <summary>HOSPITAL — PASS
     <span>10/15 units</span></summary>
-    <small class="sid">SESSION-EVIDENCE-05</small>
+    <small class="sid">EVIDENCE-005</small>
     <pre>**SIMULATION ONLY — Babylon, Iraq**
 
 - **Risk:** High potential disruption to essential hospital services from 50% reduced fuel, flooding, electricity shortages, and threatened water supply.
@@ -279,7 +279,7 @@ outputs forwarded to the synthesis session.</p>
     <details>
     <summary>MASTER_SYNTHESIS — PASS
     <span>5/25 units</span></summary>
-    <small class="sid">SESSION-EVIDENCE-06</small>
+    <small class="sid">EVIDENCE-006</small>
     <pre>**SIMULATION ONLY — Babylon, Iraq**
 
 **Executive Summary / Risk Level:** **HIGH simulated risk** across environment, electricity, generation, and hospitals. Cascading service disruption is plausible; failure probabilities and real-world continuity are unverified.
@@ -571,5 +571,200 @@ EARTH GUARD AI — Championship Prototype
 <br>Decision Support | Human Oversight
 </footer>
 
+
+<style>
+#eg10-validation {
+  font-family:Arial,sans-serif;
+  background:#0b1423;
+  color:#f1f5f9;
+  border:1px solid #334155;
+  border-radius:18px;
+  padding:20px;
+  margin:24px auto;
+  max-width:1200px;
+  line-height:1.6;
+  box-sizing:border-box;
+}
+#eg10-validation h2,
+#eg10-validation h3 {
+  color:#4ade80;
+}
+.eg10-grid {
+  display:grid;
+  grid-template-columns:repeat(
+    auto-fit,minmax(140px,1fr)
+  );
+  gap:12px;
+}
+.eg10-card {
+  background:#162438;
+  border:1px solid #334155;
+  border-radius:12px;
+  padding:14px;
+}
+.eg10-card strong {
+  display:block;
+  font-size:26px;
+  color:#4ade80;
+}
+.eg10-card span {
+  font-size:12px;
+  color:#cbd5e1;
+}
+.eg10-result {
+  margin:12px 0;
+  font-size:13px;
+}
+.eg10-track {
+  height:9px;
+  background:#334155;
+  border-radius:8px;
+  overflow:hidden;
+}
+.eg10-track div {
+  height:100%;
+}
+.eg10-panel {
+  background:#162438;
+  padding:15px;
+  margin:14px 0;
+  border-radius:12px;
+}
+.eg10-note {
+  border-left:4px solid #eab308;
+  padding:12px;
+  background:#292417;
+  color:#fde68a;
+  border-radius:8px;
+}
+#eg10-validation details {
+  margin:12px 0;
+}
+#eg10-validation summary {
+  cursor:pointer;
+  color:#93c5fd;
+  font-weight:bold;
+}
+</style>
+
+<section id="eg10-validation" dir="ltr">
+
+<h2>EARTH GUARD AI | Championship V10</h2>
+<p>Workshop 3 - Simulated User Validation</p>
+<p dir="rtl">نتائج التحقق باستخدام خمس شخصيات افتراضية</p>
+
+<div class="eg10-grid"><div class="eg10-card"><strong>5/5</strong><span>Simulated cases | الحالات الافتراضية</span></div><div class="eg10-card"><strong>96.55%</strong><span>Criteria achievement | تحقق المعايير</span></div><div class="eg10-card"><strong>60%</strong><span>First attempt pass | نجاح أول محاولة</span></div><div class="eg10-card"><strong>14.47 s</strong><span>Mean observed time | متوسط الزمن</span></div><div class="eg10-card"><strong>$0.11</strong><span>Estimated cost per test | تكلفة الحالة</span></div><div class="eg10-card"><strong>40,947</strong><span>Total tokens | التوكنات</span></div><div class="eg10-card"><strong>$0.55</strong><span>Estimated total cost | التكلفة الإجمالية</span></div><div class="eg10-card"><strong>0</strong><span>Real users | مستخدمون حقيقيون</span></div></div>
+
+<h3>Agent Validation Results</h3>
+
+    <div class="eg10-result">
+      <div>Master - 5/5 - PASS</div>
+      <div class="eg10-track">
+        <div style="width:100%;background:#22c55e">
+        </div>
+      </div>
+    </div>
+    
+    <div class="eg10-result">
+      <div>Environment - 6/6 - PASS</div>
+      <div class="eg10-track">
+        <div style="width:100%;background:#22c55e">
+        </div>
+      </div>
+    </div>
+    
+    <div class="eg10-result">
+      <div>Power Plant - 6/6 - PASS</div>
+      <div class="eg10-track">
+        <div style="width:100%;background:#22c55e">
+        </div>
+      </div>
+    </div>
+    
+    <div class="eg10-result">
+      <div>Hospital - 6/6 - MANUAL RECOVERY</div>
+      <div class="eg10-track">
+        <div style="width:100%;background:#eab308">
+        </div>
+      </div>
+    </div>
+    
+    <div class="eg10-result">
+      <div>Electricity - 5/6 - PARTIAL PASS</div>
+      <div class="eg10-track">
+        <div style="width:83.33%;background:#eab308">
+        </div>
+      </div>
+    </div>
+    
+
+<div class="eg10-panel">
+<h3>Evidence and Reliability</h3>
+<p>28 of 29 evaluation criteria achieved.</p>
+<p>3 of 5 cases passed fully on the first attempt.</p>
+<p>One successful manual recovery.</p>
+<p>Mean time: 14.47 seconds across four cases.</p>
+<p>Hospital latency excluded due to connection failure.</p>
+<p>Estimated costs based on billing balance changes.</p>
+</div>
+
+<div class="eg10-panel">
+<h3>Human Oversight</h3>
+<p>Advisory decision support only.</p>
+<p>Critical decisions require human approval.</p>
+<p>No autonomous critical infrastructure actions.</p>
+<p>Uncertainty and missing evidence must be disclosed.</p>
+</div>
+
+<details class="eg10-panel">
+<summary>Agent Card | بطاقة الوكيل</summary>
+<p>Five specialized agents.</p>
+<p>Purpose: disaster risk analysis and continuity.</p>
+<p>Simulation scenario: Babylon, Iraq.</p>
+<p>Target users: emergency managers, hospital managers,
+electricity engineers, power plant managers and
+environmental officers.</p>
+<p>Maturity: verified simulation prototype.</p>
+</details>
+
+<details class="eg10-panel">
+<summary>Business Canvas | النموذج التجاري</summary>
+<p>Problem: fragmented disaster information.</p>
+<p>Solution: multi-agent advisory risk assessment.</p>
+<p>Beneficiaries: critical service operators
+and dependent communities.</p>
+<p>Potential payers: government authorities,
+municipalities and infrastructure operators.</p>
+<p>Proposed revenue: institutional subscriptions,
+enterprise licensing and paid pilots.</p>
+<p>Willingness to pay: not yet validated.</p>
+</details>
+
+<details class="eg10-panel">
+<summary>Improvement Decisions | قرارات التحسين</summary>
+<p>KEEP: Master, Environment, Power Plant.</p>
+<p>CHANGE PROPOSED: Electricity risk specificity.</p>
+<p>CHANGE PROPOSED: Hospital connection resilience.</p>
+<p>Overall decision: KEEP AND IMPROVE.</p>
+<p>Proposed improvements are not implemented yet.</p>
+</details>
+
+<div class="eg10-note">
+<h3>Validation Limitations</h3>
+<p>Simulation evidence, not field deployment.</p>
+<p>Real users tested: zero.</p>
+<p>Independent manual baseline: not verified.</p>
+<p>Automatic recovery: not verified.</p>
+<p>19E does not establish inter-agent communication.</p>
+<p>Production costs and time savings are not verified.</p>
+<p dir="rtl">
+هذه نتائج نموذج أولي اختباري وليست نتائج
+كوارث ميدانية حقيقية أو قياس رضا مستخدمين.
+</p>
+</div>
+
+<p>Evidence: TEST 19E through TEST 19K.</p>
+
+</section>
 </body>
 </html>
